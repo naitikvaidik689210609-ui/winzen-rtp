@@ -1,0 +1,40 @@
+name: WinZenRTP
+version: 1.2.0
+main: com.winzen.winzenrtp.WinZenRTPPlugin
+api-version: '26.3'
+author: WinZen
+description: GUI based random teleport with dimension locks
+folia-supported: true
+softdepend: [PlaceholderAPI]
+
+commands:
+  rtp:
+    description: Open the RTP menu or teleport directly
+    usage: /rtp [overworld|nether|end]
+    aliases: [wild, randomtp]
+  rtplock:
+    description: Lock a dimension
+    usage: /rtplock <overworld|nether|end>
+  rtpunlock:
+    description: Unlock a dimension
+    usage: /rtpunlock <overworld|nether|end>
+  winzenrtp:
+    description: WinZenRTP reload and status
+    usage: /winzenrtp <reload|status>
+    aliases: [wrtp]
+
+permissions:
+  winzenrtp.use:
+    default: true
+  winzenrtp.lock:
+    default: op
+  winzenrtp.unlock:
+    default: op
+  winzenrtp.reload:
+    default: op
+  winzenrtp.status:
+    default: op
+  winzenrtp.bypass.cooldown:
+    default: false
+  winzenrtp.bypass.lock:
+    default: false
